@@ -26,11 +26,11 @@ FoodShare is a MERN web application that helps food donors share surplus food wi
 
 ### Home page
 
-<img src="screenshots/home.png" alt="Home page" width="100%">
+<img src="home.png" alt="Home page" width="100%">
 
 ### Post form
 
-<img src="screenshots/post-form.png" alt="Post form" width="100%">
+<img src="post-form.png" alt="Post form" width="100%">
 
 <table>
   <tr>
@@ -38,22 +38,22 @@ FoodShare is a MERN web application that helps food donors share surplus food wi
     <th width="50%">Collected food</th>
   </tr>
   <tr>
-    <td><img src="screenshots/available-food.png" alt="Available food" width="100%"></td>
-    <td><img src="screenshots/collected-food.png" alt="Collected food" width="100%"></td>
+    <td><img src="available-food.png" alt="Available food" width="100%"></td>
+    <td><img src="collected-food.png" alt="Collected food" width="100%"></td>
   </tr>
   <tr>
     <th>Searching food</th>
     <th>Category filter</th>
   </tr>
   <tr>
-    <td><img src="screenshots/search.png" alt="Searching food" width="100%"></td>
-    <td><img src="screenshots/category-filter.png" alt="Selected category filter" width="100%"></td>
+    <td><img src="search.png" alt="Searching food" width="100%"></td>
+    <td><img src="category-filter.png" alt="Selected category filter" width="100%"></td>
   </tr>
 </table>
 
 ### Contact details
 
-<img src="screenshots/contact.png" alt="Contact details at the end of the page" width="100%">
+<img src="/contact.png" alt="Contact details at the end of the page" width="100%">
 
 ---
 
