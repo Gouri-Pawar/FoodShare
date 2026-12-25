@@ -1,6 +1,14 @@
+<div align="center">
+
 # FoodShare
 
 FoodShare is a MERN web application that helps food donors share surplus food with community organizations. Donors can post food and pickup details, and organizations can claim a donation and mark it as collected.
+
+[Features](#features) · [Screenshots](#screenshots) · [Setup](#setup-and-installation) · [Run](#run-the-application) · [API](#api-endpoints)
+
+</div>
+
+---
 
 ## Features
 
@@ -11,6 +19,39 @@ FoodShare is a MERN web application that helps food donors share surplus food wi
 - **View food details** including allergens and pickup notes.
 - **See dashboard counts** for total, available, claimed and collected donations.
 - **Use the responsive layout** with illustrated sections and success messages.
+
+---
+
+## Screenshots
+
+### Home page
+
+<img src="screenshots/home.png" alt="Home page" width="100%">
+
+### Post form
+
+<img src="screenshots/post-form.png" alt="Post form" width="100%">
+
+<table>
+  <tr>
+    <th width="50%">Available food</th>
+    <th width="50%">Collected food</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/available-food.png" alt="Available food" width="100%"></td>
+    <td><img src="screenshots/collected-food.png" alt="Collected food" width="100%"></td>
+  </tr>
+  <tr>
+    <th>Searching food</th>
+    <th>Category filter</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/search.png" alt="Searching food" width="100%"></td>
+    <td><img src="screenshots/category-filter.png" alt="Selected category filter" width="100%"></td>
+  </tr>
+</table>
+
+---
 
 ## Technologies
 
@@ -60,6 +101,8 @@ FoodShare/
 └── package.json
 ```
 
+---
+
 ## Setup and installation
 
 You need Node.js, npm and a running MongoDB instance. Node.js 22 or newer is recommended.
@@ -107,6 +150,8 @@ npx vite
 
 Open the local URL printed by Vite, usually [http://localhost:5173](http://localhost:5173). The API is available at [http://localhost:5001/api/donations](http://localhost:5001/api/donations).
 
+---
+
 ## API endpoints
 
 | Method | Endpoint | Purpose |
@@ -142,6 +187,8 @@ Use sample donations to check the following behavior.
 | Delete an available donation | It disappears after confirmation |
 | Delete a claimed donation through the API | The request is rejected |
 | Restart the backend and refresh | Saved donations remain visible |
+
+---
 
 ## AI development experience
 
