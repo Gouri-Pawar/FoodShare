@@ -192,22 +192,6 @@ Use sample donations to check the following behavior.
 | Delete a claimed donation through the API | The request is rejected |
 | Restart the backend and refresh | Saved donations remain visible |
 
----
-
-## AI development experience
-
-I tried to sign in to the Code0 VS Code extension several times. I signed in successfully on the Frigga website, but the extension did not complete sign-in in VS Code. I could not use Code0 for development and used other AI tools to assist with FoodShare.
-
-The development tasks I worked through with AI assistance included
-
-1. Designing the donation model and its validation rules.
-2. Creating the Express routes for posting, claiming and collecting donations.
-3. Building the React dashboard, donation form and filters.
-4. Updating the layout, illustrations and responsive styles.
-5. Troubleshooting startup and API errors and checking the donation workflow.
-
-These are not Code0 tasks. The Code0 sign-in issue prevented me from completing the requested Code0 activities.
-
 ## Current limitations
 
 - The app has no user accounts. Anyone using it can claim, collect or delete an available donation.
