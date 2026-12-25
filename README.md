@@ -51,6 +51,10 @@ FoodShare is a MERN web application that helps food donors share surplus food wi
   </tr>
 </table>
 
+### Contact details
+
+<img src="screenshots/contact.png" alt="Contact details at the end of the page" width="100%">
+
 ---
 
 ## Technologies
